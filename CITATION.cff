@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "s[AI]smic scanner"
+type: software
+authors:
+  - family-names: Ariss
+    given-names: Mayar
+repository-code: "https://github.com/mayar-ariss/sAIsmic_scanner"
+license: GPL-3.0-only
+version: "1.0"
+date-released: 2025-08-14
+preferred-citation:
+  type: article
+  title: "Seismic assessment of unreinforced masonry façades from images using macroelement-based modeling"
+  authors:
+    - family-names: Ariss
+      given-names: Mayar
+    - family-names: Pantoja-Rosero
+      given-names: Bryan German
+    - family-names: Duarte
+      given-names: Fabio
+    - family-names: Klimenka
+      given-names: Mikita
+    - family-names: Ratti
+      given-names: Carlo
+  journal: "Communications Engineering"
+  volume: 4
+  issue: 1
+  start: 155
+  year: 2025
+  doi: "10.1038/s44172-025-00487-2"
+  url: "https://www.nature.com/articles/s44172-025-00487-2"

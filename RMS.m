@@ -2,8 +2,8 @@
 %% Setup
 clear; clc; close all;
 set(groot,'defaultAxesTickLabelInterpreter','default');
-modelPath = 'C:/Users/mayar/OneDrive - Massachusetts Institute of Technology/FEM_buildings/results/Approach_B/p4_09_Country_house_4/EFM_analysis/results.mat';
-outputFolder = fullfile("C:\Users\mayar\OneDrive - Massachusetts Institute of Technology\FEM_buildings\results\Approach_B\p4_08_Country_house_3\pushover_images", 'figures'); % <- create a 'figures' folder if needed
+modelPath = 'results/Approach_B/p4_09_Country_house_4/EFM_analysis/results.mat';
+outputFolder = fullfile("results/Approach_B/p4_08_Country_house_3/pushover_images", 'figures'); % <- create a 'figures' folder if needed
 
 load(modelPath);
 
@@ -22,7 +22,7 @@ periods = [
 
 nModes = 10;
 nDOF_per_node = 6;
-modeFolder = 'C:/Users/mayar/OneDrive - Massachusetts Institute of Technology/FEM_buildings/results/Approach_B/p4_08_Country_house_3/EFM_analysis/outputFiles/Modal1/';
+modeFolder = 'results/Approach_B/p4_08_Country_house_3/EFM_analysis/outputFiles/Modal1/';
 
 wallsToAnalyze = [2,3];
 

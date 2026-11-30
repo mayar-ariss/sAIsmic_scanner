@@ -2,7 +2,7 @@
 %% Plot Corrected ADRS Curves for Different Thicknesses (Full Nodal Masses) + Drift Thresholds
 clear; clc; close all;
 
-modelFolder = 'C:/Users/mayar/OneDrive - Massachusetts Institute of Technology/FEM_buildings/results/Approach_B/p4_08_Country_house_3/EFM_analysis';
+modelFolder = 'results/Approach_B/p4_08_Country_house_3/EFM_analysis';
 thicknesses = [0.20, 0.225, 0.25, 0.275, 0.30, 0.325, 0.35, 0.375, 0.40, 0.425, 0.45, 0.475, 0.50];
 removeLastN = 10;
 
@@ -107,7 +107,7 @@ grid on; box on;
 % xlim([0, 0.05]);
 % ylim([0, 2]);
 
-outputFolder = fullfile("C:\Users\mayar\OneDrive - Massachusetts Institute of Technology\FEM_buildings\results\Approach_B\p4_08_Country_house_3\pushover_images", 'figures');
+outputFolder = fullfile("results/Approach_B/p4_08_Country_house_3/pushover_images", 'figures');
 if ~exist(outputFolder, 'dir'), mkdir(outputFolder); end
 
 exportgraphics(gcf, fullfile(outputFolder, 'adrs_curves_thicknesses_drift.pdf'), 'ContentType', 'vector');
