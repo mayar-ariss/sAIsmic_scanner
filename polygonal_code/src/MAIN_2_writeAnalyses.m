@@ -3,7 +3,7 @@ close all
 clear all
 
 %%%% change this to the folder where you have Opensees.exe and Macroelement3d.ddl
-analysisFolder = '/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/FEM_buildings/src';
+analysisFolder = '/path/to/opensees'; % set this before running
 
 % the project name gives the name to the tcl files
 projectName = 'EFM';  

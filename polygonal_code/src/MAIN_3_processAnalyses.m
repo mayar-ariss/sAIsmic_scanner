@@ -1,6 +1,6 @@
 %% options
 %%%% change this to the folder where you have Opensees.exe and Macroelement3d.ddl
-analysisFolder = '/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/FEM_buildings/src';
+analysisFolder = '/path/to/opensees'; % set this before running
 
 % file containing all information of the model (must contain the model in a variable
 % with the same name)

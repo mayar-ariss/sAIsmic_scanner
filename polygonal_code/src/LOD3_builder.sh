@@ -1,6 +1,6 @@
 #!/bin/bash
 #FreeCAD path
-export FREECADPATH=/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/Contents/Resources/bin #eddychanged bin pathname to mac version
+export FREECADPATH=${FREECADPATH:-/path/to/FreeCAD/bin} # FreeCAD's bin folder; set FREECADPATH or edit this line
 
 main_LOD3_file=$1 #eddychanged $
 
