@@ -442,13 +442,14 @@ for face_idx = 1:length(faces)
         %%%%%%%%%%%%%%%%%%%%
         %%%% SAVE FILES %%%%
         %%%%%%%%%%%%%%%%%%%%
-        save_file(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls/sorted_coordinates.txt', X_sorted, Y_sorted, Z_sorted, node_name, 'sorted_coordinates');
-        save_file(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls/elem_coordinates.txt', num_elements, elements_with_nodes, 'elem_coordinates');
-        save_file(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls/restraints.txt', combined_with_names, 'restraints');
-        save_file(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls/initial_loads.txt', init_load_nod, direction, type, value, 'initial_loads');
+        if ~exist(fullfile('output', 'all_walls'), 'dir'), mkdir(fullfile('output', 'all_walls')); end
+        save_file(prefix, 'output/all_walls/sorted_coordinates.txt', X_sorted, Y_sorted, Z_sorted, node_name, 'sorted_coordinates');
+        save_file(prefix, 'output/all_walls/elem_coordinates.txt', num_elements, elements_with_nodes, 'elem_coordinates');
+        save_file(prefix, 'output/all_walls/restraints.txt', combined_with_names, 'restraints');
+        save_file(prefix, 'output/all_walls/initial_loads.txt', init_load_nod, direction, type, value, 'initial_loads');
 
 %                 % Save X_sorted, Y_sorted, Z_sorted, and node_name to a text file on the desktop
-%                 output_file = '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/sorted_coordinates.txt';
+%                 output_file = 'output/sorted_coordinates.txt';
 %                 fid = fopen(output_file, 'w');
 %                 if fid == -1
 %                     error('Could not open file for writing: %s', output_file);
@@ -461,7 +462,7 @@ for face_idx = 1:length(faces)
 %         
 %         
 %                 % Save elements_with_nodes to a text file on the desktop
-%                 output_file = '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/elem_coordinates.txt';
+%                 output_file = 'output/elem_coordinates.txt';
 %                 fid = fopen(output_file, 'w');
 %                 if fid == -1
 %                     error('Could not open file for writing: %s', output_file);
@@ -482,7 +483,7 @@ for face_idx = 1:length(faces)
 %                 end
 %         
 %                 % Save node names and restraints to a text file on the desktop
-%                 output_file = '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/restraints.txt';
+%                 output_file = 'output/restraints.txt';
 %                 fid = fopen(output_file, 'w');
 %                 if fid == -1
 %                     error('Could not open file for writing: %s', output_file);
@@ -497,7 +498,7 @@ for face_idx = 1:length(faces)
 %         
 %         
 %                 % Save initial loads to a text file
-%                 output_file = '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/initial_loads.txt';
+%                 output_file = 'output/initial_loads.txt';
 %                 fid = fopen(output_file, 'w');
 %                 if fid == -1
 %                     error('Could not open file for writing: %s', output_file);

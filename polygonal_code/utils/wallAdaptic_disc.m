@@ -2,7 +2,7 @@
 
 function [successOutput, node_name] = wallAdaptic_disc(XPiers_filtered, YPiers_filtered, ZPiers_filtered, XSpandrels_filtered, YSpandrels_filtered, ZSpandrels_filtered, XNodes_filtered, YNodes_filtered, ZNodes_filtered, X_face, Y_face)
 
-addpath('/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/FEM_buildings/src/utils/hex_and_rgb_v1.1.1'); %careful, / for macOS and \ for Windows
+addpath(fullfile(fileparts(mfilename('fullpath')), 'hex_and_rgb_v1.1.1')); % colour helpers bundled next to this file
 
 %FILE NAME
 fn='_BUILDING2';
@@ -583,10 +583,11 @@ for face_idx = 1:length(faces)
         %%%%%%%%%%%%%%%%%%%%
         %%%% SAVE FILES %%%%
         %%%%%%%%%%%%%%%%%%%%
-        save_file_disc(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls_disc/sorted_coordinates.txt', X_sorted, Y_sorted, Z_sorted, node_name, 'sorted_coordinates');
-        save_file_disc(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls_disc/elem_coordinates.txt', num_elements, elements_with_nodes, 'elem_coordinates');
-        save_file_disc(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls_disc/restraints.txt', blocks_with_names, 'restraints');
-        save_file_disc(prefix, '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/all_walls_disc/initial_loads.txt', init_load_nod, direction, type, value, 'initial_loads');
+        if ~exist(fullfile('output', 'all_walls_disc'), 'dir'), mkdir(fullfile('output', 'all_walls_disc')); end
+        save_file_disc(prefix, 'output/all_walls_disc/sorted_coordinates.txt', X_sorted, Y_sorted, Z_sorted, node_name, 'sorted_coordinates');
+        save_file_disc(prefix, 'output/all_walls_disc/elem_coordinates.txt', num_elements, elements_with_nodes, 'elem_coordinates');
+        save_file_disc(prefix, 'output/all_walls_disc/restraints.txt', blocks_with_names, 'restraints');
+        save_file_disc(prefix, 'output/all_walls_disc/initial_loads.txt', init_load_nod, direction, type, value, 'initial_loads');
 
 
 

@@ -2,7 +2,7 @@
 function [successOutput, XPiers_filtered, YPiers_filtered, ZPiers_filtered, XSpandrels_filtered, YSpandrels_filtered, ZSpandrels_filtered, XNodes_filtered, YNodes_filtered, ZNodes_filtered, X_face, Y_face] = drawModelTremuri( model, varargin )
 
 %[successOutput, XPiers_filtered, YPiers_filtered, ZPiers_filtered, XSpandrels_filtered, YSpandrels_filtered, ZSpandrels_filtered, XNodes_filtered, YNodes_filtered, ZNodes_filtered, X_face, Y_face]=generateModel(readTremuriInput('house1.txt'), 'ColorPiers', [0.2 0.2 1.0], 'ColorSpandrels', [0.2 1. .2], 'styleNodes', 'sk')
-addpath('/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/FEM_buildings/src/utils/hex_and_rgb_v1.1.1'); %careful, / for macOS and \ for Windows
+addpath(fullfile(fileparts(mfilename('fullpath')), 'hex_and_rgb_v1.1.1')); % colour helpers bundled next to this file
 
 p = inputParser;
 

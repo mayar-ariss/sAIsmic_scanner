@@ -2,11 +2,13 @@
 
 function [successOutput] = wallAdaptic_disc_corr(XPiers_filtered, YPiers_filtered, ZPiers_filtered, XSpandrels_filtered, YSpandrels_filtered, ZSpandrels_filtered, XNodes_filtered, YNodes_filtered, ZNodes_filtered, X_face, Y_face)
 
-addpath('/Users/mayar/Desktop/ICL/4Y/Thesis/Codes/FEM_buildings/src/utils/hex_and_rgb_v1.1.1'); %careful, / for macOS and \ for Windows
+addpath(fullfile(fileparts(mfilename('fullpath')), 'hex_and_rgb_v1.1.1')); % colour helpers bundled next to this file
 
 %FILE NAME
 fn='_BUILDING2_corr';
-save_file_path = '/Users/mayar/Desktop/ICL/4Y/Thesis/Eddy/building_2_disc/sorted_coordinates.txt';
+save_file_path = fullfile('output', 'building_2_disc', 'sorted_coordinates.txt'); % output files are written here
+[save_dir, ~, ~] = fileparts(save_file_path);
+if ~exist(save_dir, 'dir'), mkdir(save_dir); end
 
 % Combine X_face and Y_face into a single cell array to generate all 4
 % walls
